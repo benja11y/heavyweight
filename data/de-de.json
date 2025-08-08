@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "country": "DE",
+    "language": "de",
+    "locale": "de-DE",
+    "name": "Deutsch (Deutschland)",
+    "dateFormat": "DD.MM.YYYY",
+    "addressFormat": ["line1", "line2", "zip city"]
+  },
+  "ui": {
+    "siteTitle": "Heavyweight",
+    "tagline": "Die ganze Seriosität, ohne Gebühren",
+    "description": "Heavyweight lässt Sie wichtig aussehende Briefe in Sekunden erstellen.",
+    "watchPresentation": "Präsentation ansehen",
+    "readBlogPost": "Blog-Beitrag lesen",
+    "learnMore": "Lesen Sie die Info-Seite für weitere Informationen.",
+    "buttons": {
+      "updatePdf": "PDF aktualisieren",
+      "downloadPdf": "PDF herunterladen",
+      "uploadPdf": "Vorherige PDF hochladen",
+      "updateLanguage": "Sprache aktualisieren"
+    },
+    "sections": {
+      "recipient": "Empfänger: An wen senden Sie diesen Brief?",
+      "topic": "Thema: Was ist das Thema dieses Briefes?",
+      "firm": "Kanzlei: Wer sendet diesen Brief?",
+      "user": "Sie: In wessen Namen schreiben sie?",
+      "languageRegion": "Sprache & Region"
+    },
+    "labels": {
+      "snootiness": "Seriosität:",
+      "partners": "Anzahl Partner:",
+      "floor": "Stockwerk:",
+      "firmAge": "Alter der Kanzlei:",
+      "nameSource": "Was ist die Quelle der Namen?",
+      "language": "Sprache:",
+      "years": "Jahre"
+    },
+    "placeholders": {
+      "recipientName": "Name des Empfängers",
+      "addressLine1": "Empfänger-Adresse Zeile 1",
+      "addressLine2": "Empfänger-Adresse Zeile 2",
+      "addressLine3": "Empfänger-Adresse Zeile 3",
+      "subject": "Betreff",
+      "letterBody": "Briefinhalt",
+      "userName": "Ihr Name"
+    },
+    "selectOptions": {
+      "prefillExamples": {
+        "custom": "Benutzerdefiniert",
+        "delta": "Delta",
+        "amazon": "Amazon",
+        "tesla": "Tesla",
+        "landlord": "Vermieter-Reparaturanfrage (Beispiel)",
+        "workplace": "Arbeitsplatz (Beispiel)",
+        "client": "Überfälliger Kunde (Allgemeine Vorlage)",
+        "securityDeposit": "Kaution-Rückforderung (Allgemeine Vorlage)"
+      },
+      "nameSources": {
+        "mayflower": "Gründerväter-Namen",
+        "greenwich": "Münchener Geschäftsleute",
+        "enron": "Deutsche Industrielle",
+        "dressage": "Reitsport-Vertreter",
+        "declarationSigners": "Historische Persönlichkeiten"
+      },
+      "titles": {
+        "mr": "Herr",
+        "ms": "Frau",
+        "mx": "Mx."
+      }
+    }
+  },
+  "letter": {
+    "defaultSalutation": "Sehr geehrte Damen und Herren,",
+    "defaultClosing": "Mit freundlichen Grüßen,",
+    "subjectPrefix": "Betreff:"
+  },
+  "exampleRecipients": {
+    "delta": {
+      "recipientName": "Delta Airlines",
+      "recipientAddressLine1": "1010 Delta Blvd.",
+      "recipientAddressLine2": "Atlanta, GA, 30354",
+      "recipientAddressLine3": "USA",
+      "reSubject": "Flug-Rückerstattung",
+      "textBody": "Beschwerde über Ihren Flug hier einfügen. \n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "amazon": {
+      "recipientName": "Amazon Services LLC",
+      "recipientAddressLine1": "410 Terry Ave N",
+      "recipientAddressLine2": "Seattle, WA, 98101",
+      "recipientAddressLine3": "USA",
+      "reSubject": "Amazon-Rückerstattung",
+      "textBody": "Beschwerde über Ihre Amazon-Erfahrung hier einfügen. \n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "tesla": {
+      "recipientName": "Tesla HQ",
+      "recipientAddressLine1": "1 Tesla Rd",
+      "recipientAddressLine2": "Austin, TX, 78725",
+      "recipientAddressLine3": "USA",
+      "reSubject": "Tesla-Rückerstattung",
+      "textBody": "Beschwerde über Ihre Tesla-Erfahrung hier einfügen. \n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "landlord": {
+      "recipientName": "Herr Schmidt",
+      "recipientAddressLine1": "Musterstraße 15",
+      "recipientAddressLine2": "Wohnung A",
+      "recipientAddressLine3": "10117 Berlin",
+      "reSubject": "Warmwasser-Probleme in der Musterstraße 15",
+      "textBody": "Ich wohne in Ihrem Eigentum in der Musterstraße 15. Seit dem 15. April 2025 hat meine Wohnung keinen konstanten Wasserdruck oder warmes Wasser. An vielen Tagen, einschließlich aber nicht beschränkt auf den 15. April, 17. April, 19. April, 22. April, 25. April, 27. April, 2. Mai, 4. Mai und 5. Mai, kam aus meinem Duschkopf nur ein kaltes Rinnsal.\n\nNach deutschem Recht haben Sie die Verpflichtung, eine bewohnbare, sichere und hygienische Wohnung zur Verfügung zu stellen. Das Versäumnis, mir warmes Wasser zu liefern, verstößt gegen diese Verpflichtung. Ich habe Sie bereits am 20. April 2025 über die anhaltenden Probleme mit der Dusche informiert, aber die Situation hat sich nicht verbessert.\n\nBitte schicken Sie sofort einen Wartungstechniker, um das Problem mit dem warmen Wasser und dem Wasserdruck zu beheben. Sobald diese Reparaturen abgeschlossen sind, sind wir bereit zu verhandeln, welcher Prozentsatz der Miete für den entsprechenden Zeitraum ermäßigt werden sollte.\n\nWir freuen uns auf Ihre prompte Antwort. Ich behalte mir alle Rechte vor."
+    },
+    "workplace": {
+      "recipientName": "Karen Anderson",
+      "recipientAddressLine1": "OCF Café",
+      "recipientAddressLine2": "Musterallee 1575",
+      "recipientAddressLine3": "80333 München",
+      "reSubject": "Lohn- und Arbeitszeit-Verstöße",
+      "textBody": "Es ist mir zu Ohren gekommen, dass Arbeiter im OCF Café keine Überstunden-Vergütung für Stunden erhalten, die über die erlaubte Menge hinaus gearbeitet wurden. Ihre Kategorisierung von Baristas als freigestellt, obwohl sie nicht angestellt sind und weniger als 40.000€ pro Jahr verdienen, ist wahrscheinlich ein Verstoß gegen Landes- und Bundesrecht. Zusätzlich ist es flagrant illegal, Baristas zu suggerieren, dass sie ausstempeln sollen, obwohl sie noch Reinigungsaufgaben zu erledigen haben.\n\nDie Baristas des OCF Cafés sind geliebte Mitglieder unserer lokalen Gemeinschaft. Jane arbeitet ehrenamtlich im Tierheim zwischen den Schichten, während Olive ein integraler Bestandteil der lokalen Luftakrobatik-Gruppe ist. Sie verdienen einen Arbeitsplatz, der ihre Beiträge anerkennt und sie angemessen bezahlt.\n\nWir freuen uns auf Ihre Antwort, einschließlich einer vollständigen Liste der Zahlungen, die Sie jedem Mitarbeiter zu leisten gedenken. Wir behalten uns natürlich alle Rechte vor."
+    }
+  },
+  "addresses": [
+    ["Maximilianstraße", "80539 München"],
+    ["Unter den Linden", "10117 Berlin"],
+    ["Königsallee", "40212 Düsseldorf"],
+    ["Neuer Wall", "20354 Hamburg"],
+    ["Zeil", "60313 Frankfurt am Main"],
+    ["Marienplatz", "80331 München"],
+    ["Friedrichstraße", "10117 Berlin"],
+    ["Hauptwache", "60313 Frankfurt am Main"],
+    ["Jungfernstieg", "20354 Hamburg"],
+    ["Kurfürstendamm", "10719 Berlin"],
+    ["Leopoldstraße", "80802 München"],
+    ["Steinstraße", "20095 Hamburg"],
+    ["OpernPlatz", "60313 Frankfurt am Main"]
+  ],
+  "nameSources": {
+    "mayflower": {
+      "first": ["Johann", "Elisabeth", "Johann", "Franz", "Christoph", "Maria", "Salomon", "Wilhelm", "Josef", "Priscilla", "Robert", "Alice", "Meilen", "Rose", "Franz", "Sarah", "Samuel", "Stefan", "Elisabeth", "Giles", "Konstanze", "Damaris", "Oceanus", "Eduard", "Richard", "Edmund", "Peter", "Robert", "Giles", "Thomas", "Andreas", "Katharina", "Begierde", "Roger", "Wilhelm", "Jasper", "Dorothy", "Eduard", "Elisabeth", "Georg", "Elias", "Gilbert", "Liebe", "Ringen", "Richard", "Isaak", "Bartholomäus", "Erinnern", "Susanna", "Gelöst", "Agnus", "Heinrich", "Demut", "Joan", "Anna", "Jakob", "Moses", "Digory"],
+      "last": ["Billington", "Martin", "Prower", "Langemore", "Mullins", "Carter", "Rigsdale", "Standish", "Eaton", "Hopkins", "Fischer", "Doten", "Leister", "Britteridge", "Clarke", "Gärtner", "Margeson", "Braun", "Warren", "Jones", "Alden", "Coppin", "Heale", "English", "Allerton", "Parker", "Trevore", "Williamson", "Carver", "Weiß", "Minter", "Howland", "Wilder", "Latham", "Mehr", "Bradford", "Mai", "Winslow", "Barker", "Soule", "Geschichte", "Brewster", "Norris", "Hooke", "Jackson", "Holbeck", "Thompson", "Tilley", "Cooper", "Sampson", "Hurst", "Cook", "Rogers", "Tinker", "Fuller", "Turner", "Chilton", "Crackstone"]
+    },
+    "greenwich": {
+      "first": ["Michael", "Patricia", "Thomas", "Javier", "Francia", "Craig", "Gerald", "Jennifer", "Debbie", "Hector", "Katharine", "Walter", "Jillian", "Seth", "Hale", "Isra", "Lisa", "Sally", "Eric", "Kimberly", "Andrea", "Maria", "John", "Ellen", "Edward", "Adam", "Gregory", "Joshua", "Franz", "Margaret", "Marilyn", "Glen", "Jill", "James", "Ronald", "Robert", "Claudia", "Nicole", "Linda", "Christopher", "Donald", "Charles", "Stephanie", "Allyson", "Peter", "Keith", "Valerie", "Barbara", "Blake", "Christina", "Carol", "Alice", "Elisabeth", "Christine", "Laura", "Tiffany", "Morgan", "Susan", "Frederick", "Douglas", "Pamela", "Noah", "Mary", "Dawn", "Allison", "Tracy", "Wilhelm", "Lynn", "Marianne", "Donna", "Paul", "Alison", "Karen", "Dean", "Amaris", "Hilary", "Ogden", "Ingrid", "Sandra", "Ramya", "Daniel", "Samuelle", "Coline", "Jonathan", "Cathleen", "Joseph", "Myra", "Jan", "Lucy", "Genevieve", "Julia", "Abbe", "Kathleen", "Sharon", "Brigitte", "Martin", "Aaron", "David", "Nan", "Mark", "Lindy", "Katherine", "Rosemarie", "Brian", "Abigail", "Janet", "Jaysen", "Stephen", "Richard", "Anthony", "Noelle", "Victoria", "Cheryl", "Ammar", "Rosalind", "Kristen", "Lauren", "Sean", "Andrew", "Jane", "Vinay", "Averardo", "Aakash", "Sylvester", "Sheila", "Kara", "Nerlyn", "Alexander", "Jocelyn", "Caryn", "Chloe", "Samuel", "Felice", "Geralyn", "Steven", "Diego", "Sophia", "Ferdinando", "Vernon", "Pragati", "Cathryn", "Joanne", "Louisa", "Amelia", "Joyce", "Joan", "Maya", "Jeffrey", "Karsten", "Alexis", "Erika", "Michelle", "Catherine", "Stacey", "Jordan", "Cliff", "Stacy", "Bonnie"],
+      "last": ["Müller", "Schmidt", "Schneider", "Fischer", "Weber", "Meyer", "Wagner", "Becker", "Schulz", "Hoffmann", "Schäfer", "Koch", "Bauer", "Richter", "Klein", "Wolf", "Schröder", "Neumann", "Schwarz", "Zimmermann", "Braun", "Krüger", "Hofmann", "Hartmann", "Lange", "Schmitt", "Werner", "Schmitz", "Krause", "Meier", "Lehmann", "Schmid", "Schulze", "Maier", "Köhler", "Herrmann", "König", "Walter", "Mayer", "Huber", "Kaiser", "Fuchs", "Peters", "Lang", "Scholz", "Möller", "Weiß", "Jung", "Hahn", "Schubert", "Vogel", "Friedrich", "Keller", "Günther", "Frank", "Berger", "Winkler", "Roth", "Beck", "Lorenz", "Baumann", "Franke", "Albrecht", "Simmel", "Sommer", "Krämer", "Stein", "Groß", "Haas", "Schuster", "Ernst", "Kunz", "Kurz", "Hansen", "Vogt", "Sauer", "Arnold", "Wolff", "Pfeiffer"]
+    },
+    "enron": {
+      "first": ["Philipp", "Johann", "Harpreet", "Robert", "Susanne", "Eric", "Don", "Sally", "Robert", "Lynn", "Sandra", "Rick", "Larry", "Mike", "Michelle", "Monika", "Shelley", "Sean", "Martin", "Jeff", "Dana", "Craig", "David", "James", "Stacy", "Lindy", "Tom", "Chris", "Frank", "Daren", "Maria", "Johann", "Drew", "Lisa", "Randall", "Tracy", "Chris", "Douglas", "Daron", "Johann", "Michael", "Mark", "Mark", "Maria", "Steven", "Rod", "Marie", "Scott", "Juan", "Johann", "Keith", "Stanley", "Kevin", "Dan", "Tana", "Vince", "Steven", "Peter", "Kam", "Jeff", "Louise", "Tori", "Johann", "Kenneth", "Matthew", "Andrew", "Eric", "Michelle", "Teb", "Philipp", "Paul", "Michael", "Kay", "Thomas", "Lawrence", "Danny", "Mike", "Bradley", "Jonathan", "Errol", "Steven", "Albert", "Patrice", "Matthew", "Scott", "Gerald", "Stephanie", "Joe", "Susan", "Debra", "Vladi", "Philipp", "Kevin", "Joe", "Dutch", "Bill", "Jay", "Cooper", "Andrea", "Richard", "Robin", "Benjamin", "Kevin", "Elisabeth", "Eric", "Holden", "Monique", "Richard", "Diana", "Darrell", "Jim", "Susan", "Cara", "Sara", "Jeffrey", "Richard", "Hunter", "Jeffery", "Ryan", "Matt", "Geir", "Steven", "Theresa", "Carol", "James", "Joe", "Chris", "Geoffery", "Fletcher", "Mike", "Kate", "Mark", "Jane", "Paul", "Judy", "Barry", "Kim", "Kimberly", "Charles", "Lawrence", "Stacey", "Mark", "Jason", "Wilhelm", "Jason", "Paul", "Andy", "Johann"],
+      "last": ["Adler", "Arndt", "Bauer", "Baumann", "Becker", "Berger", "Böhm", "Braun", "Busch", "Dietrich", "Engel", "Ernst", "Fischer", "Frank", "Friedrich", "Fuchs", "Graf", "Groß", "Haas", "Hahn", "Hansen", "Hartmann", "Heinrich", "Herrmann", "Hoffmann", "Huber", "Jung", "Kaiser", "Kaufmann", "Keller", "Klein", "Koch", "König", "Kramer", "Krause", "Krüger", "Kuhn", "Kunz", "Lang", "Lehmann", "Lorenz", "Ludwig", "Maier", "Martin", "Mayer", "Meier", "Meyer", "Möller", "Müller", "Neumann", "Otto", "Paul", "Peters", "Richter", "Roth", "Sauer", "Schäfer", "Schmidt", "Schmitt", "Schmitz", "Schneider", "Scholz", "Schröder", "Schubert", "Schulte", "Schulz", "Schulze", "Schwarz", "Simon", "Sommer", "Stein", "Thomas", "Vogel", "Wagner", "Walter", "Weber", "Weiß", "Werner", "Wilke", "Winter", "Wolf", "Wolff", "Zimmermann"]
+    },
+    "dressage": {
+      "first": ["Belinda", "Susan", "Heather", "Robert", "Charlotte", "Allison", "Sloan", "Robert", "Kyra", "Jackie", "Jan", "Patricia", "Laura", "Lendon", "Hilda", "Marjorie", "Frank", "Guy", "Tami", "Ashley", "Courtney", "Isaac", "Carol", "Libby", "Adrienne", "Anna", "Edith", "Debbie", "Karen", "Alvin", "Dorothy", "Leslie", "Mikala", "Jessica", "Marcus", "Hartmann", "Annie", "Kasey", "Steffen", "Lars", "Sandy", "Donnan", "Michael", "Rick", "Jane", "Sabine", "Günther", "Lynn", "Kate", "Lois", "Earl", "Christine", "Roxanne", "Sarah", "Hiram", "Elaine", "Lisa", "Johann"],
+      "last": ["Baudin", "Blinks", "Blitz", "Borg", "Bredahl", "Brock", "Doak", "Dover", "Downton", "Ducci", "Ebeling", "Galvin", "Graves", "Gray", "Gurney", "Haines", "Henry", "Henry", "Hoag", "Holzer", "King-Dye", "Kitts", "Lavell", "Locke", "Lyle", "Marek", "Master", "McDonald", "McIntosh", "Moore", "Morkis", "Morse", "Münter", "Newberry-Ransehousen", "Orlob", "Pauly", "Peavy", "Perry-Glass", "Peters", "Petersen", "Pflueger", "Plumb", "Poulin", "Rockefeller-Silvia", "Savoie", "Schut-Kery", "Seidel", "Seidemann", "Shoemaker", "Stephens", "Foster Thomson", "Traurig", "Trunnell", "Tubman", "Tuttle", "Watt", "Wilcox", "Winnett"]
+    },
+    "declarationSigners": {
+      "first": ["Johann", "Josiah", "Wilhelm", "Matthew", "Samuel", "Johann", "Robert", "Elbridge", "Stefan", "Wilhelm", "Roger", "Samuel", "Wilhelm", "Oliver", "Philipp", "Franz", "Ludwig", "Richard", "Johann", "Franz", "Johann", "Abraham", "Robert", "Benjamin", "Benjamin", "Johann", "Georg", "Jakob", "Georg", "Jakob", "Georg", "Caesar", "Georg", "Thomas", "Samuel", "Wilhelm", "Thomas", "Karl", "Georg", "Richard", "Thomas", "Benjamin", "Thomas", "Franz", "Carter", "Wilhelm", "Josef", "Johann", "Eduard", "Thomas", "Thomas", "Arthur", "Button", "Lyman", "Georg"],
+      "last": ["Hancock", "Bartlett", "Whipple", "Thornton", "Adams", "Adams", "Treat Paine", "Gerry", "Hopkins", "Ellery", "Sherman", "Huntington", "Williams", "Wolcott", "Livingston", "Lewis", "Morris", "Stockton", "Witherspoon", "Hopkinson", "Hart", "Clark", "Morris", "Rush", "Franklin", "Morton", "Clymer", "Smith", "Taylor", "Wilson", "Ross", "Rodney", "Read", "McKean", "Chase", "Paca", "Stone", "Carroll", "Wythe", "Henry Lee", "Jefferson", "Harrison", "Nelson", "Lightfoot Lee", "Braxton", "Hooper", "Hewes", "Penn", "Rutledge", "Heyward", "Lynch", "Middleton", "Gwinnett", "Hall", "Walton"]
+    }
+  },
+  "fontFamily": ["Comic Neue", "Arial", "Times", "Bodoni Moda", "Linden Hill"],
+  "defaultVariables": {
+    "snootiness": 3,
+    "format": {
+      "1": "A4",
+      "2": "Letter"
+    },
+    "logo": {
+      "letters": "DCH",
+      "box": {
+        "color": "red",
+        "direction": "left"
+      }
+    },
+    "userName": "Hans Müller",
+    "userTitle": "Herr",
+    "recipientName": "Name des Empfängers",
+    "recipientTitle": "Titel des Empfängers",
+    "recipientAddressLine1": "Musterstraße 102",
+    "recipientAddressLine2": "Wohnung 39",
+    "recipientAddressLine3": "10117 Berlin",
+    "reSubject": "Betreff",
+    "firmPartnersNames": ["Georg Dewey", "Hans Cheatem", "Amanda Howe"],
+    "firmPartnersSource": "greenwich",
+    "firmName": "Nameeee",
+    "firmYear": "1893",
+    "firmFloor": 4,
+    "firmAddressLine1": "Unter den Linden 5",
+    "firmAddressLine2": "4. Stock",
+    "firmAddressLine3": "10117 Berlin",
+    "firmPhone": "030-123-456-7890",
+    "salutation": "Sehr geehrte Damen und Herren,",
+    "textBody": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "closing": "Mit freundlichen Grüßen,",
+    "senderName": "Morry Kolman"
+  }
+}

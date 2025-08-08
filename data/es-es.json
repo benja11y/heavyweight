@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "country": "ES",
+    "language": "es",
+    "locale": "es-ES",
+    "name": "Español (España)",
+    "dateFormat": "DD/MM/YYYY",
+    "addressFormat": ["line1", "line2", "city", "postal_code"]
+  },
+  "ui": {
+    "siteTitle": "Heavyweight",
+    "tagline": "Toda la seriedad, sin las comisiones",
+    "description": "Heavyweight lets you create important-looking letters in seconds.",
+    "watchPresentation": "Watch the presentation",
+    "readBlogPost": "read the blog post",
+    "learnMore": "Read the about page for more information.",
+    "buttons": {
+      "updatePdf": "Actualizar PDF",
+      "downloadPdf": "Descargar PDF",
+      "uploadPdf": "Subir PDF",
+      "updateLanguage": "Actualizar Idioma"
+    },
+    "sections": {
+      "recipient": "Recipient: Who are you sending this letter to?",
+      "topic": "Topic: What is the subject of this letter?",
+      "firm": "Firm: Who is sending this letter?",
+      "user": "You: Who are they writing on behalf of?",
+      "languageRegion": "Language & Region"
+    },
+    "labels": {
+      "snootiness": "Snootiness:",
+      "partners": "# of Partners:",
+      "floor": "Floor:",
+      "firmAge": "Age of firm:",
+      "nameSource": "What is the source of the names?",
+      "language": "Language:",
+      "years": "years"
+    },
+    "placeholders": {
+      "recipientName": "Recipient Name",
+      "addressLine1": "Recipient Address Line 1",
+      "addressLine2": "Recipient Address Line 2",
+      "addressLine3": "Recipient Address Line 3",
+      "subject": "Subject",
+      "letterBody": "Letter Body",
+      "userName": "Your Name"
+    },
+    "selectOptions": {
+      "prefillExamples": {
+        "custom": "Custom",
+        "delta": "Delta",
+        "amazon": "Amazon",
+        "tesla": "Tesla",
+        "landlord": "Landlord Repair Request (example)",
+        "workplace": "Workplace (example)",
+        "client": "Overdue Client (Generic Template)",
+        "securityDeposit": "Security Deposit Request (Generic Template)"
+      },
+      "nameSources": {
+        "mayflower": "Mayflower Manifest",
+        "greenwich": "Greenwich, CT. Town Representatives",
+        "enron": "Enron Executives",
+        "dressage": "Equestrian Riders",
+        "declarationSigners": "Declaration of Independence"
+      },
+      "titles": {
+        "mr": "Mr.",
+        "ms": "Ms.",
+        "mx": "Mx."
+      }
+    }
+  },
+  "letter": {
+    "defaultSalutation": "Es whomblah it may concern,",
+    "defaultClosing": "Sincerely,",
+    "subjectPrefix": "Re:"
+  },
+  "exampleRecipients": {
+    "delta": {
+      "recipientName": "Delta Airlines",
+      "recipientAddressLine1": "1010 Delta Blvd.",
+      "recipientAddressLine2": "Atlanta, GA, 30354",
+      "recipientAddressLine3": "United States",
+      "reSubject": "Flight Refund",
+      "textBody": "Complain about your flight here. \n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "amazon": {
+      "recipientName": "Amazon Services LLC",
+      "recipientAddressLine1": "410 Terry Ave N",
+      "recipientAddressLine2": "Seattle, WA, 98101",
+      "recipientAddressLine3": "United States",
+      "reSubject": "Amazon Refund",
+      "textBody": "Complain about your Amazon experience here. \n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "tesla": {
+      "recipientName": "Tesla HQ",
+      "recipientAddressLine1": "1 Tesla Rd",
+      "recipientAddressLine2": "Austin, TX, 78725",
+      "recipientAddressLine3": "United States",
+      "reSubject": "Tesla Refund",
+      "textBody": "Complain about your Tesla experience here. \n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    },
+    "landlord": {
+      "recipientName": "Greta Realjahb",
+      "recipientAddressLine1": "450 Harman St",
+      "recipientAddressLine2": "Unit B",
+      "recipientAddressLine3": "Brooklyn, New York",
+      "reSubject": "Hot Water Issues at 450 Harman St",
+      "textBody": "Morry Kolman resides at your property at 450 Harman St. Since April 15, 2025, Mr. Kolman's apartment has not had consistent water pressure or hot water. On many days, including but not limited to April 15, April 17, April 19, April 22, April 25, April 27, May 2, May 4, and May 5, the water coming out of Mr. Kolman's showerhead was a cold trickle.\n\nUnder New York law, you have an obligation to provide a livable, safe, and sanitary apartment. The failure to provide Mr. Kolman with hot water violates this obligation. Mr. Kolman previously notified you on April 20, 2025 of the persistent issues with the shower, but the situation has not improved.\n\nPlease send out a maintenance person to fix the issue with the hot water and water pressure immediately. Once those repairs are complete, we are willing to negotiate what percentage of rent should be discounted for the relevant period.\n\nWe look forward to your prompt reply. Mr. Kolman reserves all rights."
+    },
+    "workplace": {
+      "recipientName": "Karen Anderson",
+      "recipientAddressLine1": "OCF Coffeehouse",
+      "recipientAddressLine2": "1575 Roundhouse Road",
+      "recipientAddressLine3": "San Antonio, Texas",
+      "reSubject": "Wage and Hour Violations",
+      "textBody": "It has come to my attention that workers at OCF Coffeehouse have not been receiving overtime pay for hours worked in excess the allowed amount. Your categorization of baristas as exempt, despite the fact that they are not salaried and make less than $40K per year is likely a violation of state and federal law. Additionally, suggesting that baristas should clock out even though they still have cleaning tasks to perform is flagrantly illegal.\n\nOCF Coffeehouse's baristas are beloved members of our local community. Jane volunteers at the animal shelter between shifts, whereas Olive is an integral part of the local aerials group. They deserve a workplace that recognizes their contributions and pays them appropriately.\n\nWe look forward to your response, including a complete list of the payments you plan to provide to each staff member. We, of course, reserve all rights."
+    }
+  },
+  "addresses": [
+    ["Gran Vía", "28013 Madrid"],
+    ["Passeig de Gràcia", "08007 Barcelona"],
+    ["Calle de Alcalá", "28014 Madrid"],
+    ["Rambla del Raval", "08001 Barcelona"],
+    ["Plaza Mayor", "28012 Madrid"],
+    ["Calle de Serrano", "28001 Madrid"],
+    ["Avenida Diagonal", "08029 Barcelona"],
+    ["Calle de Fuencarral", "28004 Madrid"],
+    ["Carrer de Balmes", "08007 Barcelona"],
+    ["Puerta del Sol", "28013 Madrid"],
+    ["Las Ramblas", "08002 Barcelona"],
+    ["Calle Preciados", "28013 Madrid"],
+    ["Paseo del Prado", "28014 Madrid"]
+  ],
+  "addresses": [
+    ["Boylston St.", "Boston, MA, 02116"],
+    ["E Wolf Point Plaza", "Chicago, IL , 60606"],
+    ["Louisiana St.", "Houston, TX, 77002"],
+    ["Avenue of the Stars", "Los Angeles, CA, 90067"],
+    ["6th Ave", "New York, NY, 10019"],
+    ["University Ave.", "Palo Alto, CA, 94301"],
+    ["New York Ave., NW", "Washington, DC, 20005"],
+    ["Lexington Ave", "New York, NY, 10022"],
+    ["Century Park East", "Los Angeles, CA, 90067"],
+    ["K Street, NW", "Washington, DC, 20006"],
+    ["Avenue of the Americas", "New York, NY, 10020"],
+    ["State Street", "Boston, MA, 02109"],
+    ["South Biscayne Boulevard", "Miami, FL, 33131"]
+  ],
+  "nameSources": {
+    "mayflower": {
+      "first": ["John", "Ellen", "John", "Francis", "Christopher", "Mary", "Solomon", "William", "Joseph", "Priscilla", "Robert", "Alice", "Miles", "Rose", "Francis", "Sarah", "Samuel", "Stephen", "Elizabeth", "Giles", "Constance", "Damaris", "Oceanus", "Edward", "Richard", "Edmond", "Peter", "Robert", "Giles", "Thomas", "Andrew", "Catherine", "Desire", "Roger", "William", "Jasper", "Dorothy", "Edward", "Elizabeth", "George", "Elias", "Gilbert", "Love", "Wrestling", "Richard", "Isaac", "Bartholomew", "Remember", "Susanna", "Resolved", "Agnus", "Henry", "Humility", "Joan", "Ann", "James", "Moses", "Digory"],
+      "last": ["Billington", "Martin", "Prower", "Langemore", "Mullins", "Carter", "Rigsdale", "Standish", "Eaton", "Hopkins", "Fisher", "Doten", "Leister", "Britteridge", "Clarke", "Gardiner", "Margeson", "Brown", "Warren", "Jones", "Alden", "Coppin", "Heale", "English", "Allerton", "Parker", "Trevore", "Williamson", "Carver", "White", "Minter", "Howland", "Wilder", "Latham", "More", "Bradford", "May", "Winslow", "Barker", "Soule", "Story", "Brewster", "Norris", "Hooke", "Jackson", "Holbeck", "Thompson", "Tilley", "Cooper", "Sampson", "Hurst", "Cook", "Rogers", "Tinker", "Fuller", "Turner", "Chilton", "Crackstone"]
+    },
+    "greenwich": {
+      "first": ["Michael", "Patricia", "Thomas", "Javier", "Francia", "Craig", "Gerald", "Jennifer", "Debbie", "Hector", "Katharine", "Walter", "Jillian", "Seth", "Hale", "Isra", "Lisa", "Sally", "Eric", "Kimberly", "Andrea", "Maria", "John", "Ellen", "Edward", "Adam", "Gregory", "Joshua", "", "Francis", "Margaret", "Marilyn", "Glen", "Jill", "James", "Ronald", "Robert", "Claudia", "Nicole", "Linda", "Christopher", "Donald", "Charles", "Stephanie", "Allyson", "Peter", "Keith", "Valerie", "Barbara", "Blake", "Christina", "Carol", "Alice", "Elizabeth", "Christine", "Laura", "Tiffany", "Morgan", "Susan", "Frederick", "Douglas", "Pamela", "Noah", "Mary", "Dawn", "Allison", "Tracy", "William", "Lynn", "Marianne", "Donna", "Paul", "Alison", "Karen", "Dean", "Amaris", "Hilary", "Ogden", "Ingrid", "Sandra", "Ramya", "Daniel", "Samuelle", "Coline", "Jonathan", "Cathleen", "Joseph", "Myra", "Jan", "Lucy", "Genevieve", "Julia", "Abbe", "Kathleen", "Sharon", "Brigitte", "Martin", "Aaron", "David", "Nan", "Mark", "Lindy", "Katherine", "Rosemarie", "Brian", "Abigail", "Janet", "Jaysen", "Stephen", "Richard", "Anthony", "Noelle", "Victoria", "Cheryl", "Ammar", "Rosalind", "Kristen", "Lauren", "Sean", "Andrew", "Jane", "Vinay", "Averardo", "Aakash", "Sylvester", "Sheila", "Kara", "Nerlyn", "Alexander", "Jocelyn", "Caryn", "Chloe", "Samuel", "Felice", "Geralyn", "Steven", "Diego", "Sophia", "Ferdinando", "Vernon", "Pragati", "Cathryn", "Joanne", "Louisa", "Amelia", "Joyce", "Joan", "Maya", "Jeffrey", "Karsten", "Alexis", "Erika", "Michelle", "Catherine", "Stacey", "Jordan", "Cliff", "Stacy", "Bonnie"],
+      "last": ["Acerbo", "Aleman", "Amundson", "Anderson", "Andrews", "Appelbaum", "Arzeno", "Ashworth", "Auch", "Aufderheide", "Bacon", "Bayram", "Edmundson", "Bednar", "Behringer", "Beiley", "Blank", "Blume", "Bocchino", "Bologna", "Brennan-Galvin", "Broadhurst", "Brodsky", "Brown", "Brumberg", "Burgweger", "Butler", "Cahill", "Cahn", "Canner", "Capalbo", "Capparelle", "Carosella", "Carroll", "Carter", "Carthaus", "Casson", "Chaney", "Chapman", "Chaudhri", "Cochran", "Colford", "Collins", "Conway", "Costello", "Cowie", "Cowin", "Cruikshank", "Dadakis", "Damsky", "Darula", "DeFelice", "Delany", "Devaney", "Dietrich", "Downey", "Ducret", "Duff", "Eckert", "Edwards", "Estevez", "Evangelista", "Evans", "Feldman", "Fenton", "Ferraro", "Finn", "Finz", "Flynn", "Fontana", "Fortunato", "Frantz", "Freedman", "Galindo", "Galvin", "Garelick", "Gaudioso-Zeale", "Genvovese", "Ghiorse", "Giannuzzi", "Gladstone", "Goldstein", "Goss", "Guadalupe", "Gunn", "Hammond", "Hang", "Haroche", "Harris", "Shaye", "Hindman", "Hopley", "Terese", "Jones", "Kantor", "Cate", "Keller", "Kelly", "Klein", "Klockenbrink", "Kniffen", "Krasnor", "Genny", "Lane", "Langel", "Large", "Kate", "Lazar", "Leader", "Lee", "Leibrock", "Leonard", "Levine", "Levy", "Lewis", "Lilien", "LoBalbo", "Mac", "Macaluso", "Malin", "McCarthy", "McDaniel", "Medhurst", "Merrill", "Meskers", "Bill", "Sanders", "Montier", "Moor", "Moore", "Spencer", "Moss", "Murad", "Murdock", "Myer", "Neuman", "Nicastro", "Niemynski", "Olesen", "Olmsted", "Brash", "Pande", "Parsons", "Pascarella", "Patel", "Pecora", "Pell", "Perloe", "Phelan", "Philbin", "Pierson", "Popp", "Porricelli", "Riddle", "Rogers", "Rosenbaum", "Rosenfeld", "Rovelli", "Rubin", "Molly", "Samponaro", "Sanchez", "Scarpelli", "Schiro", "Schwartz", "Shankman", "Snyder", "Soler", "Soni", "Sprung", "Cathy", "Steinhart", "Stone", "Sulich", "Sullivan", "Szabo", "Jay", "Thakor", "Tichio", "Tobin", "Dyer", "Treibick", "Urdang", "Vagner", "Van", "Brachel", "Voulgaris"]
+    },
+    "enron": {
+      "first": ["Philip", "John", "Harpreet", "Robert", "Susan", "Eric", "Don", "Sally", "Robert", "Lynn", "Sandra", "Rick", "Larry", "Mike", "Michelle", "Monika", "Shelley", "Sean", "Martin", "Jeff", "Dana", "Craig", "David", "James", "Stacy", "Lindy", "Tom", "Chris", "Frank", "Daren", "Mary", "John", "Drew", "Lisa", "Randall", "Tracy", "Chris", "Douglas", "Daron", "John", "Michael", "Mark", "Mark", "Mary", "Steven", "Rod", "Marie", "Scott", "Juan", "John", "Keith", "Stanley", "Kevin", "Dan", "Tana", "Vince", "Steven", "Peter", "Kam", "Jeff", "Louise", "Tori", "John", "Kenneth", "Matthew", "Andrew", "Eric", "Michelle", "Teb", "Phillip", "Paul", "Michael", "Kay", "Thomas", "Lawrence", "Danny", "Mike", "Bradley", "Jonathan", "Errol", "Steven", "Albert", "Patrice", "Matthew", "Scott", "Gerald", "Stephanie", "Joe", "Susan", "Debra", "Vladi", "Phillip", "Kevin", "Joe", "Dutch", "Bill", "Jay", "Cooper", "Andrea", "Richard", "Robin", "Benjamin", "Kevin", "Elizabeth", "Eric", "Holden", "Monique", "Richard", "Diana", "Darrell", "Jim", "Susan", "Cara", "Sara", "Jeffrey", "Richard", "Hunter", "Jeffery", "Ryan", "Matt", "Geir", "Steven", "Theresa", "Carol", "James", "Joe", "Chris", "Geoffery", "Fletcher", "Mike", "Kate", "Mark", "Jane", "Paul", "Judy", "Barry", "Kim", "Kimberly", "Charles", "Lawrence", "Stacey", "Mark", "Jason", "William", "Jason", "Paul", "Andy", "John"],
+      "last": ["Allen", "Arnold", "Arora", "Badeer", "Bailey", "Bass", "Baughman", "Beck", "Benson", "Blair", "Brawner", "Buy", "Campbell", "Carson", "Cash", "Causholli", "Corman", "Crandall", "Cuilla", "Dasovich", "Davis", "Dean", "Delainey", "Derrick", "Dickson", "Donoho", "Donohoe", "Dorland", "Ermis", "Farmer", "Fischer", "Forney", "Fossum", "Gang", "Gay", "Geaccone", "Germany", "Gilberth-Smith", "Giron", "Giffith", "Grigsby", "Guzman", "Haedicke", "Hain", "Harris", "Hayslett", "Heard", "Hendrickson", "Hernandez", "Hodge", "Holst", "Horton", "Hyatt", "Hyvl", "Jones", "Kaminski", "Kean", "Keavey", "Keiser", "King", "Kitchen", "Kuykendall", "Lavorato", "Lay", "Lenhart", "Lewis", "Linder", "Lokay", "Lokey", "Love", "Lucci", "Maggi", "Mann", "Martin", "May", "McCarty", "McConnell", "Mckay", "Mckay", "McLaughlin", "Merriss", "Meyers", "Mims-Thurston", "Motley", "Neal", "Nemec", "Panus", "Parks", "Pereira", "Perlingiere", "Pimenov", "Platter", "Presto", "Quenet", "Quigley", "Rapp", "Reitmeyer", "Richey", "Ring", "Ring", "Rodrigue", "Rogers", "Ruscitti", "Sager", "Saibi", "Salisbury", "Sanchez", "Sanders", "Scholtes", "Schoolcraft", "Schwieger", "Scott", "Semperger", "Shackleton", "Shankman", "Shapiro", "Shively", "Skilling", "Slinger", "Smith", "Solberg", "South", "Staab", "St. Clair", "Steffes", "Stepenovitch", "Stokley", "Storey", "Sturm", "Swerzbin", "Symes", "Taylor", "Tholt", "Thomas", "Townsend", "Tycholiz", "Ward", "Watson", "Weldon", "Whalley", "White", "Whitt", "Williams", "Williams", "Wolfe", "Zipper", "Zufferli"]
+    },
+    "dressage": {
+      "first": ["Belinda", "Susan", "Heather", "Robert", "Charlotte", "Allison", "Sloan", "Robert", "Kyra", "Jackie", "Jan", "Patricia", "Laura", "Lendon", "Hilda", "Marjorie", "Frank", "Guy", "Tami", "Ashley", "Courtney", "Isaac", "Carol", "Libby", "Adrienne", "Anna", "Edith", "Debbie", "Karen", "Alvin", "Dorothy", "Leslie", "Mikala", "Jessica", "Marcus", "Hartmann", "Annie", "Kasey", "Steffen", "Lars", "Sandy", "Donnan", "Michael", "Rick", "Jane", "Sabine", "Guenter", "Lynn", "Kate", "Lois", "Earl", "Christine", "Roxanne", "Sarah", "Hiram", "Elaine", "Lisa", "John"],
+      "last": ["Baudin", "Blinks", "Blitz", "Borg", "Bredahl", "Brock", "Doak", "Dover", "Downton", "Ducci", "Ebeling", "Galvin", "Graves", "Gray", "Gurney", "Haines", "Henry", "Henry", "Hoag", "Holzer", "King-Dye", "Kitts", "Lavell", "Locke", "Lyle", "Marek", "Master", "McDonald", "McIntosh", "Moore", "Morkis", "Morse", "Münter", "Newberry-Ransehousen", "Orlob", "Pauly", "Peavy", "Perry-Glass", "Peters", "Petersen", "Pflueger", "Plumb", "Poulin", "Rockefeller-Silvia", "Savoie", "Schut-Kery", "Seidel", "Seidemann", "Shoemaker", "Stephens", "Foster Thomson", "Traurig", "Trunnell", "Tubman", "Tuttle", "Watt", "Wilcox", "Winnett"]
+    },
+    "declarationSigners": {
+      "first": ["John", "Josiah", "William", "Matthew", "Samuel", "John", "Robert", "Elbridge", "Stephen", "William", "Roger", "Samuel", "William", "Oliver", "Philip", "Francis", "Lewis", "Richard", "John", "Francis", "John", "Abraham", "Robert", "Benjamin", "Benjamin", "John", "George", "James", "George", "James", "George", "Caesar", "George", "Thomas", "Samuel", "William", "Thomas", "Charles", "George", "Richard", "Thomas", "Benjamin", "Thomas", "Francis", "Carter", "William", "Joseph", "John", "Edward", "Thomas", "Thomas", "Arthur", "Button", "Lyman", "George"],
+      "last": ["Hancock", "Bartlett", "Whipple", "Thornton", "Adams", "Adams", "Treat Paine", "Gerry", "Hopkins", "Ellery", "Sherman", "Huntington", "Williams", "Wolcott", "Livingston", "Lewis", "Morris", "Stockton", "Witherspoon", "Hopkinson", "Hart", "Clark", "Morris", "Rush", "Franklin", "Morton", "Clymer", "Smith", "Taylor", "Wilson", "Ross", "Rodney", "Read", "McKean", "Chase", "Paca", "Stone", "Carroll", "Wythe", "Henry Lee", "Jefferson", "Harrison", "Nelson", "Lightfoot Lee", "Braxton", "Hooper", "Hewes", "Penn", "Rutledge", "Heyward", "Lynch", "Middleton", "Gwinnett", "Hall", "Walton"]
+    }
+  },
+  "fontFamily": ["Comic Neue", "Arial", "Times", "Bodoni Moda", "Linden Hill"],
+  "defaultVariables": {
+    "snootiness": 3,
+    "format": {
+      "1": "A4",
+      "2": "Letter"
+    },
+    "logo": {
+      "letters": "DCH",
+      "box": {
+        "color": "red",
+        "direction": "left"
+      }
+    },
+    "userName": "John Doe",
+    "userTitle": "Mr.",
+    "recipientName": "Recipient Name",
+    "recipientTitle": "Recipient Title",
+    "recipientAddressLine1": "102 Main Street",
+    "recipientAddressLine2": "Apt 39",
+    "recipientAddressLine3": "Cambridge, MA, 02138",
+    "reSubject": "Subject",
+    "firmPartnersNames": ["George Dewey", "John Cheatem", "Amanda Howe"],
+    "firmPartnersSource": "greenwich",
+    "firmName": "Nammeeee",
+    "firmYear": "1893",
+    "firmFloor": 4,
+    "firmAddressLine1": "5 John F. Kennedy St.",
+    "firmAddressLine2": "4th Floor",
+    "firmAddressLine3": "Cambridge, MA, 02138",
+    "firmPhone": "123-456-7890",
+    "salutation": "To whom it may concern,",
+    "textBody": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "closing": "Sincerely,",
+    "senderName": "Morry Kolman"
+  }
+}
